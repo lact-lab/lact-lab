@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 32" width="840" height="32" role="img" aria-label="Pastel Pixel Divider">
+  <style>
+    .pixel { shape-rendering: crispEdges; }
+    .dot1 { animation: hop 2.0s ease-in-out infinite; }
+    .dot2 { animation: hop 2.0s ease-in-out 0.25s infinite; }
+    .dot3 { animation: hop 2.0s ease-in-out 0.50s infinite; }
+    .dot4 { animation: hop 2.0s ease-in-out 0.75s infinite; }
+    .dot5 { animation: hop 2.0s ease-in-out 1.00s infinite; }
+    @keyframes hop {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Soft Mist Lines -->
+  <rect x="20" y="15" width="320" height="2" rx="1" fill="#D5DFE8"/>
+  <rect x="500" y="15" width="320" height="2" rx="1" fill="#D5DFE8"/>
+
+  <!-- Cute Animated Pastel Pixel Dots & Mini Cat Paw Center -->
+  <g class="pixel">
+    <rect x="356" y="13" width="8" height="8" rx="2" fill="#8EDBD0" class="dot1"/>
+    <rect x="376" y="13" width="8" height="8" rx="2" fill="#A5D8F3" class="dot2"/>
+
+    <!-- Tiny Pixel Paw Print -->
+    <g transform="translate(404, 5)" class="dot3">
+      <rect x="2"  y="4" width="5" height="5" fill="#F4B2CA"/>
+      <rect x="10" y="1" width="5" height="5" fill="#F4B2CA"/>
+      <rect x="18" y="1" width="5" height="5" fill="#F4B2CA"/>
+      <rect x="26" y="4" width="5" height="5" fill="#F4B2CA"/>
+      <rect x="8"  y="9" width="17" height="10" fill="#F4B2CA"/>
+      <rect x="11" y="19" width="11" height="3" fill="#F4B2CA"/>
+    </g>
+
+    <rect x="456" y="13" width="8" height="8" rx="2" fill="#A5D8F3" class="dot4"/>
+    <rect x="476" y="13" width="8" height="8" rx="2" fill="#8EDBD0" class="dot5"/>
+  </g>
+</svg>
